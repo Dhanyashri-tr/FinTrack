@@ -137,6 +137,10 @@ The core modules include user authentication, transaction management, budgeting,
 
 The application has been tested locally. Additional features and deployment improvements can be introduced in future versions.
 
+## Project Demo
+This video demonstrates the working of FinTrack, a Personal Finance Manager web application developed as an internship project.
+
+The demo showcases the application's main features, user interface, and financial management capabilities.
 ## Future Enhancements
 
 - Recurring transaction management
