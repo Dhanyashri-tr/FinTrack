@@ -157,7 +157,7 @@ The project demonstrates the use of backend programming, database management, au
 
 **Project Name:** FinTrack – Personal Finance Manager  
 **Developer:** T R DHANYASHRI  
-**Project Type:** Internship Project
+
 
 ---
 
